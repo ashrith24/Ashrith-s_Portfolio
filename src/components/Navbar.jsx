@@ -55,7 +55,6 @@ export default function Navbar() {
       <div className="nav__inner">
         <a href="#top" className="nav__logo" onClick={close} aria-label="Back to top">
           <span className="serif">{profile.initials.toLowerCase()}</span>
-          <span className="nav__logo-name">{profile.lastName}</span>
         </a>
 
         <nav className="nav__links" aria-label="Primary">

@@ -14,7 +14,7 @@ export const profile = {
   email: 'srinivasaashrithb@gmail.com',
   location: 'Visakhapatnam, India',
   timezone: 'Asia/Kolkata',
-  availability: 'Open to internships & freelance — 2026',
+  availability: 'Open to Job, Internships & Freelance',
   resume:
     'https://drive.google.com/file/d/1Wg6EzWQVEai5i3lYYzlyyfzqfrc9IH4e/view?usp=drive_link',
   heroPhoto: '/assets/PROFILE.png',
@@ -41,7 +41,7 @@ export const about = {
     after: ', user-friendly experiences.',
   },
   description:
-    'A UI designer and frontend developer with a strong interest in UI/UX and frontend technologies, currently exploring AI engineering. I build real-world applications, sharpen my problem solving through DSA, and keep learning across the software stack.',
+    'I find joy in learning, creating, exploring, and experiencing life with an open mind. Always curious about what lies ahead, I love seeing things through different perspectives and finding creativity in the little things. I believe every experience has something meaningful to teach.',
   currently: 'Exploring AI engineering',
   strengths: [
     'Creative + logical thinking',
@@ -53,7 +53,7 @@ export const about = {
 };
 
 export const stats = [
-  { value: '8.7', label: 'CGPA, B.Tech CSE' },
+  { value: '22', label: 'Years old · Born 24 Oct 2004' },
   { value: '6+', label: 'Projects shipped' },
   { value: '6', label: 'Skill areas' },
   { value: '3', label: 'Leadership roles' },
