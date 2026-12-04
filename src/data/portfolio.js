@@ -10,7 +10,7 @@ export const profile = {
   initials: 'SA',
   roles: ['UI/UX Designer', 'Frontend Developer', 'DSA Enthusiast'],
   intro:
-    'I design interfaces in Figma and ship them in React, so nothing gets lost between the mockup and the browser. I care about clear hierarchy, honest micro-interactions and experiences that feel effortless.',
+    'I find joy in learning, creating, exploring, and experiencing life with an open mind. Always curious about what lies ahead, I love seeing things through different perspectives and finding creativity in the little things. I believe every experience has something meaningful to teach.',
   email: 'srinivasaashrithb@gmail.com',
   location: 'Visakhapatnam, India',
   timezone: 'Asia/Kolkata',
@@ -41,7 +41,7 @@ export const about = {
     after: ', user-friendly experiences.',
   },
   description:
-    'I find joy in learning, creating, exploring, and experiencing life with an open mind. Always curious about what lies ahead, I love seeing things through different perspectives and finding creativity in the little things. I believe every experience has something meaningful to teach.',
+    'A UI designer and frontend developer with a strong interest in UI/UX and frontend technologies, currently exploring AI engineering. I build real-world applications, sharpen my problem solving through DSA, and keep learning across the software stack.',
   currently: 'Exploring AI engineering',
   strengths: [
     'Creative + logical thinking',
